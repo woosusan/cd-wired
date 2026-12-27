@@ -1,132 +1,86 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
+<!doctype html>
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>威达机电 官方网站</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-      background-color: #f4f6f8;
-      color: #333;
-    }
-    header {
-      background-color: #2c3e50;
-      color: white;
-      padding: 15px 30px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin-left: 20px;
-      font-weight: bold;
-    }
-    nav a:hover {
-      color: #1abc9c;
-    }
-    .hero {
-      text-align: center;
-      padding: 100px 20px;
-      background: linear-gradient(135deg, #1abc9c, #16a085);
-      color: white;
-    }
-    .hero h1 {
-      font-size: 3em;
-      margin-bottom: 20px;
-    }
-    .hero p {
-      font-size: 1.2em;
-      margin-bottom: 30px;
-    }
-    .hero a.button {
-      display: inline-block;
-      padding: 12px 30px;
-      background-color: white;
-      color: #16a085;
-      border-radius: 5px;
-      font-weight: bold;
-      text-decoration: none;
-      transition: 0.3s;
-    }
-    .hero a.button:hover {
-      background-color: #1abc9c;
-      color: white;
-    }
-    section {
-      padding: 60px 20px;
-      max-width: 1000px;
-      margin: 0 auto;
-    }
-    h2 {
-      text-align: center;
-      margin-bottom: 40px;
-      color: #2c3e50;
-    }
-    .links a {
-      display: inline-block;
-      margin: 10px 20px;
-      padding: 10px 20px;
-      background-color: #16a085;
-      color: white;
-      border-radius: 5px;
-      text-decoration: none;
-      transition: 0.3s;
-    }
-    .links a:hover {
-      background-color: #1abc9c;
-    }
-    footer {
-      text-align: center;
-      padding: 20px;
-      background-color: #2c3e50;
-      color: white;
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Wired Mechanical &amp; Electrical (Chengdu) Ltd. Co. — industrial electrical enclosures, junction boxes, connectivity, automation components and project quotations.">
+  <meta name="theme-color" content="#ff4800">
+  <title>WIRED | Industrial Electrical Solutions</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <header>
-    <div class="logo"><strong>威达机电</strong></div>
-    <nav>
-      <a href="#about">关于我们</a>
-      <a href="#products">产品展示</a>
-      <a href="#contact">联系我们</a>
-      <a href="https://github.com/yourusername" target="_blank">GitHub</a>
-    </nav>
-  </header>
-
-  <div class="hero">
-    <h1>欢迎来到 威达机电</h1>
-    <p>专业高效，让电联接更智能</p>
-    <a href="#about" class="button">了解更多</a>
-  </div>
-
-  <section id="about">
-    <h2>关于我们</h2>
-    <p style="text-align:center;">威达机电 致力于为客户提供高质量的电联接产品和服务。我们的团队拥有丰富的经验和无限创意。</p>
-  </section>
-
-  <section id="products">
-    <h2>产品展示</h2>
-    <div class="links" style="text-align:center;">
-      <a href="#">威达机电产品</a>
-      <a href="#">魏德米勒Weidmuller产品 B</a>
-      <a href="#">菲尼克斯PhoenixContact产品 C</a>
+  <a class="skip" href="#main" data-en="Skip to content" data-zh="跳至正文">Skip to content</a>
+  <header class="header" id="home">
+    <div class="header-inner wrap">
+      <a class="logo" href="#home" aria-label="Wired home"><img src="assets/logo.png" alt="Wired" width="533" height="461"></a>
+      <nav id="nav" aria-label="Main navigation">
+        <a class="active" href="#home" data-en="Home" data-zh="首页">Home</a>
+        <a href="#products" data-en="Products" data-zh="产品中心">Products</a>
+        <a href="#custom" data-en="Custom Solutions" data-zh="定制方案">Custom Solutions</a>
+        <a href="#brands" data-en="Brands" data-zh="品牌中心">Brands</a>
+        <a href="#about" data-en="About Us" data-zh="关于我们">About Us</a>
+        <a href="#contact" data-en="Contact" data-zh="联系我们">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <div class="languages" aria-label="Website language"><button type="button" data-lang="en" aria-pressed="true">EN</button><span>/</span><button type="button" data-lang="zh" aria-pressed="false">中文</button></div>
+        <a class="button nav-quote" href="mailto:admin@cd-wired.cn?subject=Request%20for%20Quotation" data-rfq="general" data-en="Request a quote" data-zh="立即询价">Request a quote</a>
+        <button type="button" class="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button>
+      </div>
     </div>
-  </section>
-
-  <section id="contact">
-    <h2>联系我们</h2>
-    <p style="text-align:center;">邮箱：info@cd-wired.cn | 电话：028-87653459</p>
-    <p style="text-align:center;">地址：四川省 成都市 金牛区</p>
-  </section>
-
-  <footer>
-    &copy; 2025 Ryly
-nx 公司版权所有
-  </footer>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <h1 id="hero-title" data-en="Industrial electrical solutions. Built to your requirements." data-zh="工业电气解决方案，按您的需求定制。">Industrial electrical solutions. Built to your requirements.</h1>
+        <div class="accent"></div>
+        <p data-en="Electrical enclosures, junction boxes and industrial connectivity products." data-zh="工业电气箱体、接线箱及电气连接产品。">Electrical enclosures, junction boxes and industrial connectivity products.</p>
+        <div class="actions"><a class="button" href="mailto:admin@cd-wired.cn?subject=Request%20for%20Quotation" data-rfq="general"><span data-en="Request a quote" data-zh="立即询价">Request a quote</span><span aria-hidden="true">→</span></a><a class="text-link" href="#products"><span data-en="Explore products" data-zh="浏览产品">Explore products</span><span aria-hidden="true">→</span></a></div>
+      </div>
+      <div class="hero-art"><img src="assets/wallmount.jpg" alt="Wall-mounted industrial electrical enclosures from the Wired product archive" fetchpriority="high" width="661" height="661"></div>
+    </section>
+    <div class="wrap">
+      <section class="custom" id="custom" aria-labelledby="custom-title">
+        <div class="custom-photo"><img src="assets/junction-boxes.jpg" alt="Wired junction boxes including a box with installed terminal blocks" width="700" height="700"></div>
+        <div class="custom-copy">
+          <div class="section-label" data-en="Custom solutions" data-zh="定制解决方案">Custom solutions</div>
+          <h2 id="custom-title" data-en="From your drawing to a configured enclosure" data-zh="从客户图纸到电气箱体配套方案">From your drawing to a configured enclosure</h2>
+          <div class="accent"></div>
+          <p data-en="Share your drawings, dimensions, specifications or bill of materials (BOM). We can discuss the enclosure, terminal layout, component selection and assembly requirements for your project." data-zh="欢迎提供图纸、尺寸、技术规格或物料清单（BOM），我们可根据项目需求沟通箱体、端子布局、元件选型及装配配套方案。">Share your drawings, dimensions, specifications or bill of materials (BOM). We can discuss the enclosure, terminal layout, component selection and assembly requirements for your project.</p>
+          <a class="button" data-rfq="custom" href="mailto:admin@cd-wired.cn?subject=Custom%20Enclosure%20Inquiry"><span data-en="Discuss your project" data-zh="咨询定制方案">Discuss your project</span><span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+      <section id="products" class="products" aria-labelledby="products-title">
+        <div class="section-head"><div><h2 id="products-title" data-en="Products" data-zh="产品中心">Products</h2><div class="accent"></div></div><p data-en="Explore our product categories. Contact us for models, availability and specifications." data-zh="浏览产品分类，欢迎咨询具体型号、供货情况及技术参数。">Explore our product categories. Contact us for models, availability and specifications.</p></div>
+        <div class="product-grid">
+          <a class="product" href="mailto:admin@cd-wired.cn?subject=Electrical%20Enclosures%20Inquiry" data-rfq="Electrical Enclosures" data-rfq-zh="电气箱体"><div class="product-photo"><img src="assets/enclosures.jpg" alt="Industrial metal electrical enclosures" loading="lazy"></div><div class="product-title"><h3 data-en="Electrical Enclosures" data-zh="电气箱体">Electrical Enclosures</h3><span aria-hidden="true">→</span></div></a>
+          <a class="product" href="mailto:admin@cd-wired.cn?subject=Junction%20Boxes%20Inquiry" data-rfq="Junction Boxes" data-rfq-zh="接线箱"><div class="product-photo"><img src="assets/junction-boxes.jpg" alt="Junction boxes of multiple sizes" loading="lazy"></div><div class="product-title"><h3 data-en="Junction Boxes" data-zh="接线箱 / 接线盒">Junction Boxes</h3><span aria-hidden="true">→</span></div></a>
+          <a class="product" href="mailto:admin@cd-wired.cn?subject=Terminal%20Blocks%20Inquiry" data-rfq="Terminal Blocks" data-rfq-zh="接线端子"><div class="product-photo"><img src="assets/terminals.jpg" alt="DIN rail terminal blocks and terminal strip" loading="lazy"></div><div class="product-title"><h3 data-en="Terminal Blocks" data-zh="接线端子">Terminal Blocks</h3><span aria-hidden="true">→</span></div></a>
+          <a class="product" href="mailto:admin@cd-wired.cn?subject=Connectors%20Inquiry" data-rfq="Connectors" data-rfq-zh="工业连接器"><div class="product-photo"><img src="assets/connectors.jpg" alt="Industrial electrical connectors" loading="lazy"></div><div class="product-title"><h3 data-en="Connectors" data-zh="工业连接器">Connectors</h3><span aria-hidden="true">→</span></div></a>
+          <a class="product" href="mailto:admin@cd-wired.cn?subject=Automation%20Components%20Inquiry" data-rfq="Automation Components" data-rfq-zh="自动化元器件"><div class="product-photo"><img src="assets/automation.jpg" alt="Industrial relays and electronic interface components" loading="lazy"></div><div class="product-title"><h3 data-en="Automation Components" data-zh="自动化元器件">Automation Components</h3><span aria-hidden="true">→</span></div></a>
+          <a class="product" href="mailto:admin@cd-wired.cn?subject=Panel%20Accessories%20Inquiry" data-rfq="Panel Accessories" data-rfq-zh="电气柜安装辅件"><div class="product-photo"><img src="assets/accessories.jpg" alt="Industrial mounting rail and panel accessories" loading="lazy"></div><div class="product-title"><h3 data-en="Panel Accessories" data-zh="电气柜安装辅件">Panel Accessories</h3><span aria-hidden="true">→</span></div></a>
+        </div>
+      </section>
+      <section id="brands" class="brands" aria-labelledby="brand-title">
+        <h2 id="brand-title" data-en="Brands" data-zh="品牌中心">Brands</h2><div class="accent"></div>
+        <div class="brand-grid">
+          <a href="mailto:admin@cd-wired.cn?subject=Weidmuller%20Inquiry" data-rfq="Weidmüller" class="brand"><div class="brand-logo brand-logo-weidmuller"><img src="assets/brand-weidmuller.jpg" alt="Weidmüller"></div><span data-en="Industrial connectivity" data-zh="魏德米勒 · 工业连接">Industrial connectivity</span></a>
+          <a href="mailto:admin@cd-wired.cn?subject=Phoenix%20Contact%20Inquiry" data-rfq="Phoenix Contact" class="brand"><div class="brand-logo brand-logo-phoenix"><img src="assets/brand-phoenix.jpg" alt="Phoenix Contact"></div><span data-en="Connectivity &amp; automation" data-zh="菲尼克斯 · 连接及自动化">Connectivity &amp; automation</span></a>
+          <a href="mailto:admin@cd-wired.cn?subject=MEAN%20WELL%20Inquiry" data-rfq="MEAN WELL" class="brand"><div class="brand-logo brand-logo-meanwell"><img src="assets/brand-meanwell.png" alt="MEAN WELL"></div><span data-en="Power supplies" data-zh="明纬 · 电源">Power supplies</span></a>
+          <a href="mailto:admin@cd-wired.cn?subject=APT%20Inquiry" data-rfq="APT" class="brand"><div class="brand-logo brand-logo-apt"><img src="assets/brand-apt.jpg" alt="APT"></div><span data-en="Industrial control components" data-zh="APT · 工业控制元件">Industrial control components</span></a>
+          <a href="mailto:admin@cd-wired.cn?subject=Wired%20Inquiry" data-rfq="Wired" class="brand"><div class="brand-logo brand-logo-wired"><img src="assets/logo.png" alt="Wired"></div><span data-en="Enclosures &amp; connectivity" data-zh="威达 · 箱体及电气连接">Enclosures &amp; connectivity</span></a>
+        </div>
+        <p class="brand-note" data-en="Brand names identify product lines. Supply availability and project requirements are confirmed during quotation." data-zh="品牌名称仅用于标识产品系列。供货情况及项目要求以询价确认为准。">Brand names identify product lines. Supply availability and project requirements are confirmed during quotation.</p>
+      </section>
+      <section id="about" class="about" aria-labelledby="about-title">
+        <div><h2 id="about-title" data-en="About Wired" data-zh="关于威达">About Wired</h2><div class="accent"></div></div>
+        <div><h3 data-en="Wired Mechanical &amp; Electrical (Chengdu) Ltd. Co." data-zh="成都市威达机电有限公司">Wired Mechanical &amp; Electrical (Chengdu) Ltd. Co.</h3><p data-en="We focus on industrial electrical components, enclosure products and project-based sourcing for customers in China and international markets. Contact us to discuss your application and supply requirements." data-zh="我们专注工业电气元器件、箱体产品及项目配套，为国内外客户提供产品采购与询价服务。欢迎与我们沟通您的应用场景和配套需求。">We focus on industrial electrical components, enclosure products and project-based sourcing for customers in China and international markets. Contact us to discuss your application and supply requirements.</p></div>
+      </section>
+    </div>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-inner"><div><h2 id="contact-title" data-en="Have a drawing, part number or BOM?" data-zh="有图纸、产品型号或采购清单？">Have a drawing, part number or BOM?</h2><p data-en="Email us your requirements, quantities and destination. Attach drawings or BOM files directly in your email." data-zh="请邮件告知需求、数量及交货地区，并将图纸或 BOM 文件直接作为附件发送。">Email us your requirements, quantities and destination. Attach drawings or BOM files directly in your email.</p><a class="email-address" href="mailto:admin@cd-wired.cn">admin@cd-wired.cn</a></div><a class="button" href="mailto:admin@cd-wired.cn?subject=Request%20for%20Quotation" data-rfq="general"><span data-en="Email us for a quote" data-zh="发送邮件询价">Email us for a quote</span><span aria-hidden="true">→</span></a></div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><span>© <span id="year">2026</span> <span data-en="Wired Mechanical &amp; Electrical (Chengdu) Ltd. Co." data-zh="成都市威达机电有限公司">Wired Mechanical &amp; Electrical (Chengdu) Ltd. Co.</span></span><a href="mailto:admin@cd-wired.cn">admin@cd-wired.cn</a><span>www.cd-wired.cn</span></div></footer>
 </body>
 </html>
